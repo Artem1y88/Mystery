@@ -10,5 +10,17 @@
     "randomScale2": "11",
     "lister-jitter": "425",
     "aggression": "0.5"
+  },
+  {
+    "userId": "1080579",
+    "refreshToken": "eyJhbGciOiJIUzM4NCIsInR5cCI6IkpXVCJ9.eyJkYXRhIjoiQ29Zdm9Pd25ybGVhZmZQaC9ZR3djdz09Ok81S2UrL0VDZG5uUGZNcEJqbDA0K1VESjl4QldSVTA1M3VXVnhiY3RjMDlucTJzY3c4N3NjY2NnME8vc2QycEkxeWlwMUozUDVvOWdxQmhEdkxoMzBFTVBrREJsRXZxU1dJeUpLZUlSOTZLWFFSZVpNVDd4YTVJSk44bkNyY1lSUU5ZNW1ialNGSXF6QkEyaVJKdFMyWWJZbVMxaW1LSSt0Y2ZEdnU2MFY0TUo5T2UyMUlWaUtRVExBR2FZUG1NbS9Keks5Q3NENTlBNTNPZFNIRW1iMHhFTDQ5MXZlVmhlcWFnNEprSUtwMkVRY2hTZU5CaXFwNkhWM1h6anVQdEY2UDEvTTJtK1lIaHQwa0greVZHU2E4NHQ2amFIR3R1WDI5Q0w5eHFBenpTVnZDaHZacmoxVnF0dytwYml2R0ZqRXVpRDI4NGJKRFBDeWRCVGU1bGhvQT09IiwidmVyc2lvbiI6MSwiaWF0IjoxNzk2NTk0NDgyLCJpc3MiOiJlcGljcy5nZyJ9.Rvcgp7xaJcVTsOogpE4EdGtIPq20Nzhw1nb0tTSVmBGdbO0wh9TsCoMuP3m4oWJQ",
+    "userNick": "Morphexa",
+    "dayStart": "6:04",
+    "dayEnd": "23:46",
+    "baseInterval": "33",
+    "randomScale1": "0",
+    "randomScale2": "5",
+    "lister-jitter": "455",
+    "aggression": "0.4"
   }
 ]
